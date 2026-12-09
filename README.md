@@ -1,2 +1,2 @@
 # women
-safty application
+safety application
